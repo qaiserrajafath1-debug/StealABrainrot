@@ -1,0 +1,2 @@
+# StealABrainrot
+Script 
